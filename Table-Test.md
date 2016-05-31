@@ -1,4 +1,4 @@
-This is just an experimental wiki
+This is just a test wiki page
 
 I (Kai) have trouble using hackpad, so I am trying to see whether I have better luck with a wiki.
 
